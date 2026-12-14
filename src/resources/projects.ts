@@ -6,9 +6,9 @@ import type { RawClient } from "../core/raw-client.js";
 import { uuid } from "../core/uuid.js";
 import * as s from "../core/validation/index.js";
 import {
-  automateBuildsJsonRequestSchema,
-  type AutomateBuildsJsonRequest,
-} from "../models/automate-builds-json-request.js";
+  automateProjectsJsonRequestSchema,
+  type AutomateProjectsJsonRequest,
+} from "../models/automate-projects-json-request.js";
 import { projectDetailSchema, type ProjectDetail } from "../models/project-detail.js";
 import { projectSchema, type Project } from "../models/project.js";
 import { statusMessageSchema, type StatusMessage } from "../models/status-message.js";
@@ -29,7 +29,7 @@ export class Projects {
   }
 
   /**
-   * deleteProject
+   * Delete project
    *
    * @remarks
    * Deletes an Automate project. The project must be empty of builds and sessions.
@@ -65,7 +65,7 @@ export class Projects {
   }
 
   /**
-   * getProject
+   * Get project details
    *
    * @returns Project with associated builds
    *
@@ -98,7 +98,7 @@ export class Projects {
   }
 
   /**
-   * getProjectBadgeKey
+   * Get project status badge key
    *
    * @returns Badge key string
    *
@@ -131,7 +131,7 @@ export class Projects {
   }
 
   /**
-   * listProjects
+   * List projects
    *
    * @returns Array of project objects
    *
@@ -161,7 +161,7 @@ export class Projects {
   }
 
   /**
-   * updateProject
+   * Update project
    *
    * @returns Updated project
    *
@@ -183,7 +183,7 @@ export class Projects {
         pathParams: [{ name: "projectId", value: request.projectId, schema: s.int() }],
         query: [],
         headers: [{ name: "Idempotency-Key", value: uuid(), schema: s.string() }],
-        body: { kind: "json", value: request.body, schema: automateBuildsJsonRequestSchema },
+        body: { kind: "json", value: request.body, schema: automateProjectsJsonRequestSchema },
       },
       {
         success: { kind: "json", schema: projectSchema },
@@ -209,6 +209,6 @@ export namespace Projects {
 
   export type UpdateProjectRequest = {
     projectId: number;
-    body: AutomateBuildsJsonRequest;
+    body: AutomateProjectsJsonRequest;
   };
 }

@@ -21,7 +21,7 @@ export class PlanApi {
   }
 
   /**
-   * getPlan
+   * Get plan details
    *
    * @remarks
    * Returns details of the current Automate subscription plan including parallel session capacity

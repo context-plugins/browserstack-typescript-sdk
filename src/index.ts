@@ -15,6 +15,10 @@ export {
   type AutomateBuildsJsonRequest,
 } from "./models/automate-builds-json-request.js";
 export {
+  automateProjectsJsonRequestSchema,
+  type AutomateProjectsJsonRequest,
+} from "./models/automate-projects-json-request.js";
+export {
   automateRecycleKeyJsonResponseSchema,
   type AutomateRecycleKeyJsonResponse,
 } from "./models/automate-recycle-key-json-response.js";
@@ -28,8 +32,11 @@ export { planSchema, type Plan } from "./models/plan.js";
 export { projectSchema, type Project } from "./models/project.js";
 export { projectDetailSchema, type ProjectDetail } from "./models/project-detail.js";
 export { sessionSchema, type Session } from "./models/session.js";
-export { Status1, status1Schema } from "./models/status1.js";
 export { statusMessageSchema, type StatusMessage } from "./models/status-message.js";
+export {
+  StatusBrowserStackAutomateRestSessionsApi,
+  statusBrowserStackAutomateRestSessionsApiSchema,
+} from "./models/status-browser-stack-automate-rest-sessions-api.js";
 export { Status, statusSchema } from "./models/status.js";
 
 export {

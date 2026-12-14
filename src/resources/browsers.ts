@@ -22,7 +22,7 @@ export class Browsers {
   }
 
   /**
-   * getBrowsers
+   * Get supported browsers and devices
    *
    * @remarks
    * Returns the list of operating systems, browsers, and real mobile devices supported by Automate.

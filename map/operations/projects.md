@@ -88,10 +88,10 @@ Accessor: `client.projects` · Source: `src/resources/projects.ts` · 5 operatio
 | Field | Channel | Type | Req |
 | --- | --- | --- | --- |
 | `projectId` | `path` | `number` | yes |
-| `body` | `body` | `AutomateBuildsJsonRequest` | yes |
+| `body` | `body` | `AutomateProjectsJsonRequest` | yes |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `AutomateBuildsJsonRequest` | `automateBuildsJsonRequestSchema` | `src/models/automate-builds-json-request.ts` |
+| `AutomateProjectsJsonRequest` | `automateProjectsJsonRequestSchema` | `src/models/automate-projects-json-request.ts` |
 | `Project` | `projectSchema` | `src/models/project.ts` |
 

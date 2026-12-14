@@ -26,7 +26,7 @@ export class AccessKey {
   }
 
   /**
-   * recycleAccessKey
+   * Recycle access key
    *
    * @remarks
    * Generates a new access key, invalidating the old one.

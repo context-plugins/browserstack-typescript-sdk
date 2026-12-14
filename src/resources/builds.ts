@@ -29,7 +29,7 @@ export class Builds {
   }
 
   /**
-   * deleteBuild
+   * Delete build
    *
    * @returns Build deletion confirmation
    *
@@ -62,7 +62,7 @@ export class Builds {
   }
 
   /**
-   * listBuilds
+   * List recent builds
    *
    * @returns Array of builds
    *
@@ -99,7 +99,7 @@ export class Builds {
   }
 
   /**
-   * updateBuild
+   * Update build
    *
    * @returns Updated build
    *

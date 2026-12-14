@@ -28,7 +28,7 @@ export class Sessions {
   }
 
   /**
-   * deleteSession
+   * Delete session
    *
    * @returns Session deletion confirmation
    *
@@ -61,7 +61,7 @@ export class Sessions {
   }
 
   /**
-   * getSession
+   * Get session details
    *
    * @returns Session details
    *
@@ -91,7 +91,7 @@ export class Sessions {
   }
 
   /**
-   * getSessionConsoleLogs
+   * Download console logs
    *
    * @returns Console log text
    *
@@ -124,7 +124,7 @@ export class Sessions {
   }
 
   /**
-   * getSessionLogs
+   * Download Selenium logs
    *
    * @returns Selenium log text
    *
@@ -157,7 +157,7 @@ export class Sessions {
   }
 
   /**
-   * getSessionNetworkLogs
+   * Download network logs (HAR)
    *
    * @returns HAR file
    *
@@ -190,7 +190,7 @@ export class Sessions {
   }
 
   /**
-   * listBuildSessions
+   * List sessions in a build
    *
    * @returns Array of sessions
    *
@@ -223,7 +223,7 @@ export class Sessions {
   }
 
   /**
-   * updateSession
+   * Update session status / metadata
    *
    * @returns Updated session
    *

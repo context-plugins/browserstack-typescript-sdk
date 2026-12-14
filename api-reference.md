@@ -846,7 +846,7 @@ if (result.ok) {
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>projectId</code> | <code>number</code> | - |
-| <code>body</code> | <code>[AutomateBuildsJsonRequest](src/models/automate-builds-json-request.ts)</code> | - |
+| <code>body</code> | <code>[AutomateProjectsJsonRequest](src/models/automate-projects-json-request.ts)</code> | - |
 
 </dd>
 </dl>
